@@ -1,6 +1,76 @@
 import React from 'react';
 import { Download, Building2, GraduationCap, Trophy, ChevronRight, Mail, Linkedin, Globe } from 'lucide-react';
 
+// Profile details come from https://jyotbirlamba.com
+const EXPERIENCE = [
+  {
+    company: 'Kotak Neo',
+    context: 'Trading platform of Kotak Securities',
+    location: 'Mumbai, India',
+    title: 'Product Manager',
+    period: 'Aug 2023 to Jun 2026',
+    points: [
+      { label: 'Margin Trading', text: 'Partnered with 35 people across 8+ teams to grow the existing Margin Trading vertical to 13% market share in 12 months, with interest income up 150%' },
+      { label: 'Onboarding and Trading', text: 'Led ~25 people rebuilding the trading and onboarding flows using complaint data, usage patterns and completion times, cutting activation time by 98% for 30K+ users' },
+      { label: 'Recognition', text: 'Named Product Champion for FY 2025/26 H1, one of two awardees from a 60 person product team' },
+    ],
+  },
+  {
+    company: 'DatingAI.pro',
+    context: 'Bootstrapped AI dating coach',
+    location: 'Bengaluru, India',
+    title: 'Founding Team, Product & Strategy',
+    period: 'Aug 2022 to Dec 2023',
+    points: [
+      { label: '0 to 1', text: 'Built the core product offering, onboarding and pricing by reading early user prompts, AI responses and usage patterns; the product reached 700K+ users' },
+      { label: 'Retention', text: 'Doubled week 1 paid retention through pricing iteration, with month 1 retention near 25% against a ~10% category average' },
+      { label: 'Product Design', text: 'Designed practice based dating simulations from patterns in ~50K conversations' },
+    ],
+  },
+  {
+    company: 'myDukaan.io',
+    context: 'Global e-commerce platform',
+    location: 'Bengaluru, India',
+    title: 'Product Associate',
+    period: 'Feb 2022 to Aug 2023',
+    points: [
+      { label: 'Global Expansion', text: 'Ran the user research and led expansion to 110+ countries in 60 days with ~80 people across design, QA, engineering and business, including an AppSumo launch ranked #1 product of the week' },
+      { label: 'Payments', text: 'Built cross border payments infrastructure around merchant pain points' },
+      { label: 'Migration', text: 'Led end to end migration for 8 consumer brands valued at ~$630M' },
+    ],
+  },
+  {
+    company: 'TresVista',
+    context: 'Financial services firm',
+    location: 'Mumbai, India',
+    title: 'Financial Analyst',
+    period: 'Nov 2020 to Jan 2022',
+    points: [
+      { label: 'Credit', text: 'Analyst to the credit team of one of the world’s largest sovereign wealth funds, tracking portfolio metrics and loan underwriting across a $5Bn book' },
+      { label: 'Deals', text: 'Led analysis for a 5 person deal team behind a ~$150M healthcare acquisition' },
+    ],
+  },
+];
+
+const EDUCATION = [
+  {
+    school: 'Simon Business School, University of Rochester',
+    degree: 'MBA candidate, STEM designated',
+    period: 'May 2028',
+  },
+  {
+    school: 'Sri Guru Gobind Singh College, Delhi University',
+    degree: 'Bachelor of Management Studies',
+    note: 'Star of College (2018), Achiever of the Year (2020)',
+  },
+];
+
+const DISTINCTIONS = [
+  { label: 'Side Projects', text: 'Market Ticker, a floating live price ticker on the Chrome Web Store, and Ghadicode, an index of India’s independent watchmakers.' },
+  { label: 'Talks & Workshops', text: 'Flowercity AI (Rochester, NY), IIT Hyderabad, SDA Bocconi Asia Center and IIT Bombay.' },
+  { label: 'Community', text: 'City chapter lead at The Product Folks, a 200K+ volunteer driven product community. Co-founded Untangle, an affordable mental health initiative that facilitated 1,000+ hours of therapy across 15 states.' },
+];
+
 export default function Careers() {
   return (
     <div className="py-24 px-6 max-w-4xl mx-auto">
@@ -19,13 +89,14 @@ export default function Careers() {
 
       <div className="bg-white rounded-[2rem] border border-emerald-50 shadow-2xl p-8 md:p-12 text-slate-800">
         <div className="border-b-4 border-brand pb-8 mb-8 text-center space-y-4">
-           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight uppercase break-words">Vineet Bhasin, CFA</h2>
+           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight uppercase break-words">Jyotbir Lamba</h2>
+           <p className="text-slate-500">Product manager and founder with 5+ years in fintech, ecommerce and consumer AI.</p>
            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm text-slate-600 font-medium">
-             <a href="mailto:vb528@georgetown.edu" className="flex items-center gap-2 hover:text-brand break-all"><Mail size={16} className="shrink-0" /> vb528@georgetown.edu</a>
+             <a href="mailto:jyotbirl13@gmail.com" className="flex items-center gap-2 hover:text-brand break-all"><Mail size={16} className="shrink-0" /> jyotbirl13@gmail.com</a>
              <span className="hidden sm:inline">|</span>
-             <a href="https://linkedin.com/in/vineet-bhasin-cfa" className="flex items-center gap-2 hover:text-brand break-all"><Linkedin size={16} className="shrink-0" /> in/vineet-bhasin-cfa</a>
+             <a href="https://linkedin.com/in/jyotbirlamba" className="flex items-center gap-2 hover:text-brand break-all"><Linkedin size={16} className="shrink-0" /> in/jyotbirlamba</a>
              <span className="hidden sm:inline">|</span>
-             <span className="flex items-center gap-2 whitespace-nowrap">(202) 650-3664</span>
+             <a href="https://jyotbirlamba.com" className="flex items-center gap-2 hover:text-brand break-all"><Globe size={16} className="shrink-0" /> jyotbirlamba.com</a>
            </div>
         </div>
 
@@ -35,42 +106,17 @@ export default function Careers() {
               <GraduationCap className="text-brand" size={24} />
               <h3 className="text-xl font-bold tracking-widest uppercase text-slate-800">Education</h3>
            </div>
-           
            <div className="space-y-8">
-             <div>
-               <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
-                 <h4 className="text-lg font-bold">Georgetown University, McDonough School of Business</h4>
-                 <span className="text-slate-500 font-bold text-sm">Washington D.C.</span>
+             {EDUCATION.map((e) => (
+               <div key={e.school}>
+                 <h4 className="text-lg font-bold mb-2">{e.school}</h4>
+                 <div className="flex flex-col md:flex-row justify-between items-start md:items-center text-brand font-medium">
+                   <p className="italic">{e.degree}</p>
+                   {e.period && <span className="text-sm">{e.period}</span>}
+                 </div>
+                 {e.note && <p className="text-slate-600 mt-2">{e.note}</p>}
                </div>
-               <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 text-brand font-medium">
-                 <p className="italic">Master of Business Administration</p>
-                 <span className="text-sm">July 2024 - May 2026</span>
-               </div>
-               <ul className="space-y-2 text-slate-600 list-disc ml-5">
-                  <li className="pl-2"><strong>Teaching Assistant:</strong> Tutored 200+ peers in Analytical Problem Solving course; recorded sessions for future tutor trainings</li>
-                  <li className="pl-2"><strong>Peer Advisor</strong> for students recruiting in Venture Capital and Corporate Finance roles that helped in securing internships</li>
-                  <li className="pl-2"><strong>Consulting Project with Neuberger Berman:</strong> Built a growth strategy to expand their private equity and credit investment arm in Japan; crafted a data-backed GTM strategy for fundraises by collecting data through structured interviews with asset managers</li>
-               </ul>
-             </div>
-
-             <div className="flex flex-col md:flex-row justify-between items-start md:items-center font-bold">
-               <h4 className="text-lg">CFA Charterholder</h4>
-               <span className="text-brand">July 2023</span>
-             </div>
-
-             <div>
-               <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
-                 <h4 className="text-lg font-bold">University of Delhi</h4>
-                 <span className="text-slate-500 font-bold text-sm">New Delhi, India</span>
-               </div>
-               <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 text-brand font-medium">
-                 <p className="italic">Bachelor of Management Studies</p>
-                 <span className="text-sm">August 2017 - June 2020</span>
-               </div>
-               <ul className="space-y-2 text-slate-600 list-disc ml-5">
-                  <li className="pl-2"><strong>President of Consulting Club:</strong> Completed 25+ projects; Bain-BCG actively recruited and added the school as a target school</li>
-               </ul>
-             </div>
+             ))}
            </div>
         </section>
 
@@ -80,72 +126,24 @@ export default function Careers() {
               <Building2 className="text-brand" size={24} />
               <h3 className="text-xl font-bold tracking-widest uppercase text-slate-800">Experience</h3>
            </div>
-
            <div className="space-y-10">
-             <div>
-               <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
-                 <h4 className="text-base sm:text-lg font-bold uppercase tracking-widest break-words">Amazon</h4>
-                 <span className="text-slate-500 font-bold text-sm">Seattle, WA</span>
+             {EXPERIENCE.map((job) => (
+               <div key={job.company}>
+                 <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
+                   <h4 className="text-base sm:text-lg font-bold uppercase tracking-widest break-words">{job.company} <span className="text-sm font-medium normal-case text-slate-500">({job.context})</span></h4>
+                   <span className="text-slate-500 font-bold text-sm">{job.location}</span>
+                 </div>
+                 <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 text-brand font-medium">
+                   <p className="italic">{job.title}</p>
+                   <span className="text-sm">{job.period}</span>
+                 </div>
+                 <ul className="space-y-3 text-slate-600 list-disc ml-5">
+                   {job.points.map((p) => (
+                     <li key={p.label} className="pl-2"><strong>{p.label}:</strong> {p.text}</li>
+                   ))}
+                 </ul>
                </div>
-               <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 text-brand font-medium">
-                 <p className="italic">Finance Manager Intern</p>
-                 <span className="text-sm">May 2025 - August 2025</span>
-               </div>
-               <ul className="space-y-3 text-slate-600 list-disc ml-5">
-                  <li className="pl-2"><strong>Business Performance Analysis:</strong> Owned performance analysis for Amazon's $16B+ all-up 3P Seller business across three regions by partnering with engineering and data science teams to rebuild extraction logics applied to data, improving segmentation accuracy</li>
-                  <li className="pl-2"><strong>Unit Economics Modeling:</strong> Built a working unit economics frameworks capturing fees, costs, and variable expenses on actual transaction data that replaced assumption-based rollups in the central P&L system, saving 2,300+ hours/year in manual reconciliation</li>
-                  <li className="pl-2"><strong>Margin Diagnostics:</strong> Modeled contribution margins by integrating ARPU, CAC, LTV uplift metrics and headcount, identifying key cost levers and revenue drivers and quantifying ROI across acquisition channels, pricing strategies, and customer segments</li>
-               </ul>
-             </div>
-
-             <div>
-               <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
-                 <h4 className="text-base sm:text-lg font-bold uppercase tracking-widest break-words">Reasoned Ventures <span className="text-sm font-medium normal-case text-slate-500">($150M multi-stage fund)</span></h4>
-                 <span className="text-slate-500 font-bold text-sm">Mumbai, India</span>
-               </div>
-               <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 text-brand font-medium">
-                 <p className="italic">Investment Associate</p>
-                 <span className="text-sm">October 2023 - June 2024</span>
-               </div>
-               <ul className="space-y-3 text-slate-600 list-disc ml-5">
-                  <li className="pl-2"><strong>Commercial Due Diligence:</strong> Built an investment evaluation framework combining quantitative metrics (ARR, cash burn, LTV/CAC, latency) and qualitative factors (moat, team, scalability); allocated $10M in two Series-A rounds in software infrastructure companies</li>
-                  <li className="pl-2"><strong>Financial Forecasts:</strong> Established valuation benchmarks for 15+ Fintech and Enterprise SaaS targets by performing a precedents study of recent fundraises; normalized EBITDA and Revenue multiples (EV/EBITDA, EV/Sales) across a peer group of 10+ public and private companies to determine appropriate entry valuation ranges, adjusting for size and control premiums</li>
-                  <li className="pl-2"><strong>Monetization Strategy Support:</strong> Defined subscription, usage-based and one-time pricing models for a portfolio company (e-commerce sellers' enabler), tested for pricing changes and bundling strategies, and modeled willingness to pay and price elasticity; unlocked revenue streams of $1M, increased premium tier adoption by 57% and secured $3M of fundraising commitments</li>
-               </ul>
-             </div>
-
-             <div>
-               <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
-                 <h4 className="text-base sm:text-lg font-bold uppercase tracking-widest break-words">Transition VC <span className="text-sm font-medium normal-case text-slate-500">($80M Early-Stage Fund)</span></h4>
-                 <span className="text-slate-500 font-bold text-sm">Bangalore, India</span>
-               </div>
-               <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 text-brand font-medium">
-                 <p className="italic">Investment Associate</p>
-                 <span className="text-sm">May 2022 - September 2023</span>
-               </div>
-               <ul className="space-y-3 text-slate-600 list-disc ml-5">
-                  <li className="pl-2"><strong>Deal Ownership:</strong> Led execution of $1.5M+ in early-stage investments by translating financial forecasts and product strategy into IC memos, executing term sheets, SSA/SHA agreements, and deal closures with legal partners, owning end-to-end financial evaluation</li>
-                  <li className="pl-2"><strong>Investment Committee Materials:</strong> Prepared investment memos synthesizing technical and commercial diligence using Tableau and Quicksight; implemented a standardized reporting framework and a base statistical model that reduced memo creation time by 73%</li>
-                  <li className="pl-2"><strong>Strategy Evaluation:</strong> Created revenue builds (bottom-up/cohort/funnel based) and cost builds, and integrated forecasts with unit economics and capex models to see financial impact of product decisions like new segment, price change and faster roadmap</li>
-                  <li className="pl-2"><strong>Opportunity Sizing:</strong> Built TAM/SAM/SOM analysis, conducted customer interviews and did competitor benchmarking to identify white spaces, define target segments and acquisition channels, understand product roadmaps and prioritize product features</li>
-                  <li className="pl-2"><strong>Capital Strategy:</strong> Secured $2M from the Kerala Government and participated in formation of startup policies worth over $35M</li>
-                  <li className="pl-2"><strong>Talent Development:</strong> Mentored four analysts and supervised diligence checklists; improving deal throughput by 70% m-o-m</li>
-               </ul>
-             </div>
-
-             <div>
-               <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-2">
-                 <h4 className="text-base sm:text-lg font-bold uppercase tracking-widest break-words">Oxane Partners <span className="text-sm font-medium normal-case text-slate-500">(Private Credit Solutions managing $800B AUM)</span></h4>
-                 <span className="text-slate-500 font-bold text-sm">Gurugram, India</span>
-               </div>
-               <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 text-brand font-medium">
-                 <p className="italic">Analyst - Portfolio Management Group</p>
-                 <span className="text-sm">October 2020 - August 2021</span>
-               </div>
-               <ul className="space-y-3 text-slate-600 list-disc ml-5">
-                  <li className="pl-2"><strong>Portfolio Monitoring:</strong> Led onboarding of $100M+ U.S. and European distressed mortgage portfolios by setting up valuation models, risk monitoring frameworks and SQL-based data pipelines for monthly data extraction. Conducted sensitivity analysis on interest rate and default scenarios; developed automated report generation, cutting manual effort by 80% and delivery time from five to two days</li>
-               </ul>
-             </div>
+             ))}
            </div>
         </section>
 
@@ -155,20 +153,13 @@ export default function Careers() {
               <Trophy className="text-brand" size={24} />
               <h3 className="text-xl font-bold tracking-widest uppercase text-slate-800">Distinctions</h3>
            </div>
-           
            <div className="space-y-6">
-             <div className="grid md:grid-cols-[200px_1fr] gap-4">
-                <h4 className="font-bold text-slate-800 mt-1">Side Projects</h4>
-                <p className="text-slate-600 leading-relaxed">
-                  Assisted a family restauranteur expand to six pizza stores by doing location mapping and establishing best practices of cashflow and human resource management; sold three stores for a 3x return within a year. Built an operations management plan for a family Airbnb venture comprising of 50+ residential properties.
-                </p>
-             </div>
-             <div className="grid md:grid-cols-[200px_1fr] gap-4">
-                <h4 className="font-bold text-slate-800">Technical Skills</h4>
-                <p className="text-slate-600">
-                  Financial modeling, M-365, SQL, Bloomberg, CapitalIQ, Alteryx, Tableau, PowerBi, Hyperion, Cognos
-                </p>
-             </div>
+             {DISTINCTIONS.map((d) => (
+               <div key={d.label} className="grid md:grid-cols-[200px_1fr] gap-4">
+                 <h4 className="font-bold text-slate-800">{d.label}</h4>
+                 <p className="text-slate-600 leading-relaxed">{d.text}</p>
+               </div>
+             ))}
            </div>
         </section>
 

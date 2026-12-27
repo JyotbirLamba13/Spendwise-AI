@@ -30,7 +30,7 @@ export default function Pricing() {
             <li className="flex items-center gap-2">✓ Custom categorization rules</li>
             <li className="flex items-center gap-2">✓ Priority email support</li>
           </ul>
-          <a href="mailto:vb528@georgetown.edu" className="block text-center w-full bg-accent text-brand font-bold py-3 rounded-full hover:bg-[#c3e83b] transition-colors">Book a Demo</a>
+          <a href="mailto:jyotbirl13@gmail.com" className="block text-center w-full bg-accent text-brand font-bold py-3 rounded-full hover:bg-[#c3e83b] transition-colors">Book a Demo</a>
         </div>
 
         <div className="bg-white p-8 rounded-3xl border border-emerald-50 text-left shadow-sm">
@@ -44,7 +44,7 @@ export default function Pricing() {
             <li className="flex items-center gap-2">✓ On-premise deployment options</li>
             <li className="flex items-center gap-2">✓ SOC2 compliance reports</li>
           </ul>
-          <a href="mailto:vb528@georgetown.edu" className="block text-center w-full bg-slate-100 text-slate-700 font-bold py-3 rounded-full hover:bg-slate-200 transition-colors">Contact Sales</a>
+          <a href="mailto:jyotbirl13@gmail.com" className="block text-center w-full bg-slate-100 text-slate-700 font-bold py-3 rounded-full hover:bg-slate-200 transition-colors">Contact Sales</a>
         </div>
       </div>
     </div>

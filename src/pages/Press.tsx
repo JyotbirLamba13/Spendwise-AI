@@ -8,13 +8,13 @@ export default function Press() {
        
        <div className="bg-white p-12 rounded-3xl border border-emerald-50 shadow-sm text-left">
           <h2 className="text-2xl font-bold mb-4">Media Contact</h2>
-          <p className="text-slate-600 mb-2">Vineet Bhasin</p>
-          <a href="mailto:vb528@georgetown.edu" className="text-brand font-bold hover:underline mb-8 inline-block">vb528@georgetown.edu</a>
+          <p className="text-slate-600 mb-2">Jyotbir Lamba</p>
+          <a href="mailto:jyotbirl13@gmail.com" className="text-brand font-bold hover:underline mb-8 inline-block">jyotbirl13@gmail.com</a>
           
           <h2 className="text-2xl font-bold mb-4 mt-8">Brand Guidelines</h2>
           <p className="text-slate-500 mb-4">Please download our press kit to access high-resolution logos, brand colors, and product screenshots.</p>
           <a
-            href="mailto:vb528@georgetown.edu?subject=Press%20Kit%20Request"
+            href="mailto:jyotbirl13@gmail.com?subject=Press%20Kit%20Request"
             className="inline-block bg-slate-100 text-slate-700 font-bold py-2 px-6 rounded-full hover:bg-slate-200 transition-colors">
             Request Press Kit
           </a>

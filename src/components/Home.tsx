@@ -6,7 +6,7 @@ import ReportDashboard from './ReportDashboard';
 import Features from './Features';
 import FAQ from './FAQ';
 import { AnalysisReport } from '../types';
-import { ShieldCheck, ArrowRight, Hexagon, Triangle, Circle, Square, Box, FileX } from 'lucide-react';
+import { ShieldCheck, ArrowRight, FileX } from 'lucide-react';
 import { SAMPLE_REPORT } from '../lib/sampleData';
 
 export default function Home() {
@@ -51,15 +51,6 @@ export default function Home() {
             <Hero onStartAnalysis={() => setIsAnalyzing(true)} onLoadSample={loadSampleReport} />
             
             <section className="py-20 px-6 max-w-7xl mx-auto">
-              <p className="text-center text-sm font-bold tracking-widest text-slate-400 uppercase mb-8">Trusted by modern finance teams at</p>
-              <div className="flex flex-wrap justify-center items-center gap-10 md:gap-16 opacity-60 grayscale hover:grayscale-0 transition-all duration-500 mb-20 text-slate-800">
-                <div className="flex items-center gap-2"><Hexagon fill="currentColor" size={28} /> <span className="text-xl font-bold tracking-tight">Acme Corp</span></div>
-                <div className="flex items-center gap-2"><Triangle fill="currentColor" size={28} /> <span className="text-xl font-bold tracking-tight">Globex</span></div>
-                <div className="flex items-center gap-2"><Circle fill="currentColor" size={28} /> <span className="text-xl font-bold tracking-tight">Initech</span></div>
-                <div className="flex items-center gap-2"><Box fill="currentColor" size={28} /> <span className="text-xl font-bold tracking-tight">Massive Dynamic</span></div>
-                <div className="flex items-center gap-2"><Square fill="currentColor" size={28} /> <span className="text-xl font-bold tracking-tight">Umbrella</span></div>
-              </div>
-
               <Features />
             </section>
 
@@ -97,28 +88,9 @@ export default function Home() {
               </div>
             </section>
 
-            <section className="py-24 px-6 max-w-7xl mx-auto">
-               <div className="grid md:grid-cols-2 gap-16 items-center">
-                 <div>
-                   <h2 className="text-3xl sm:text-4xl font-bold mb-8 tracking-tight break-words">Built for operators, loved by CFOs.</h2>
-                   <div className="space-y-8">
-                     {[
-                       { quote: "We uncovered $15K/year in unnecessary SaaS spend in minutes.", author: "Sarah Chen", role: "Founder, Zenith AI" },
-                       { quote: "This gave us clarity we didn’t get from our accounting tools.", author: "James Miller", role: "CFO, CloudScale" }
-                     ].map((t, i) => (
-                       <div key={i} className="border-l-2 border-accent pl-6">
-                         <p className="text-xl italic text-slate-700 mb-4 leading-relaxed">"{t.quote}"</p>
-                         <p className="font-bold">{t.author}</p>
-                         <p className="text-sm text-slate-500">{t.role}</p>
-                       </div>
-                     ))}
-                   </div>
-                 </div>
-                 <div className="bg-white p-8 rounded-3xl shadow-xl shadow-emerald-900/5 border border-emerald-50">
-                    <div className="space-y-4">
-                       <AnalyzerWidget onReportGenerated={handleReportGenerated} showDemoOnly />
-                    </div>
-                 </div>
+            <section className="py-24 px-6 max-w-xl mx-auto">
+               <div className="bg-white p-8 rounded-3xl shadow-xl shadow-emerald-900/5 border border-emerald-50">
+                  <AnalyzerWidget onReportGenerated={handleReportGenerated} showDemoOnly />
                </div>
             </section>
 

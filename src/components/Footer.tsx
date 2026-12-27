@@ -18,13 +18,13 @@ export default function Footer() {
               Enabling businesses to regain control of their capital through privacy-first financial intelligence.
             </p>
             <div className="flex gap-4">
-              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="p-2 bg-slate-50 rounded-lg hover:bg-slate-100 transition-colors text-slate-400">
+              <a href="https://x.com/jyotbirlamba" target="_blank" rel="noopener noreferrer" className="p-2 bg-slate-50 rounded-lg hover:bg-slate-100 transition-colors text-slate-400">
                 <Twitter size={20} />
               </a>
-              <a href="https://linkedin.com/in/vineet-bhasin-cfa" target="_blank" rel="noopener noreferrer" className="p-2 bg-slate-50 rounded-lg hover:bg-slate-100 transition-colors text-slate-400">
+              <a href="https://linkedin.com/in/jyotbirlamba" target="_blank" rel="noopener noreferrer" className="p-2 bg-slate-50 rounded-lg hover:bg-slate-100 transition-colors text-slate-400">
                 <Linkedin size={20} />
               </a>
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="p-2 bg-slate-50 rounded-lg hover:bg-slate-100 transition-colors text-slate-400">
+              <a href="https://github.com/JyotbirLamba13" target="_blank" rel="noopener noreferrer" className="p-2 bg-slate-50 rounded-lg hover:bg-slate-100 transition-colors text-slate-400">
                 <Github size={20} />
               </a>
             </div>
@@ -45,7 +45,7 @@ export default function Footer() {
               <li><Link to="/blog" className="hover:text-brand transition-colors">Blog</Link></li>
               <li><Link to="/careers" className="hover:text-brand transition-colors">Careers</Link></li>
               <li><Link to="/press" className="hover:text-brand transition-colors">Press</Link></li>
-              <li><a href="mailto:vb528@georgetown.edu" className="hover:text-brand transition-colors">Contact</a></li>
+              <li><a href="mailto:jyotbirl13@gmail.com" className="hover:text-brand transition-colors">Contact</a></li>
               <li><Link to="/terms" className="hover:text-brand transition-colors">Terms & Privacy</Link></li>
             </ul>
           </div>
@@ -55,7 +55,7 @@ export default function Footer() {
            <span>© 2026 ClearSpend. All rights reserved.</span>
            <div className="flex gap-8">
              <Link to="/terms" className="hover:text-brand transition-colors">Legal</Link>
-             <a href="mailto:vb528@georgetown.edu" className="hover:text-brand transition-colors">Support</a>
+             <a href="mailto:jyotbirl13@gmail.com" className="hover:text-brand transition-colors">Support</a>
            </div>
         </div>
       </div>

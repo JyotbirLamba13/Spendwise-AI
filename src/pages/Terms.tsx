@@ -16,7 +16,7 @@ export default function Terms() {
          <p>While our models are highly tuned for financial analysis, all AI-generated insights, categorizations, and savings recommendations should be reviewed by a qualified financial professional before taking action. ClearSpend is a tooling layer, not a replacement for legal or financial advising.</p>
          
          <h3>4. Contact</h3>
-         <p>For questions about these terms, please contact us at vb528@georgetown.edu.</p>
+         <p>For questions about these terms, please contact us at jyotbirl13@gmail.com.</p>
       </div>
     </div>
   );

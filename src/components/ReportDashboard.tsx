@@ -244,7 +244,7 @@ export default function ReportDashboard({ report }: Props) {
                 <h3 className="text-2xl font-bold mb-2">Want deeper analysis?</h3>
                 <p className="text-slate-600">Connect your accounting software for full historical trends and automated payroll auditing.</p>
               </div>
-              <a href="mailto:vb528@georgetown.edu" className="bg-brand text-white px-8 py-4 rounded-full font-bold flex items-center gap-2 hover:bg-emerald-900 transition-all whitespace-nowrap shadow-xl shadow-emerald-900/10">
+              <a href="mailto:jyotbirl13@gmail.com" className="bg-brand text-white px-8 py-4 rounded-full font-bold flex items-center gap-2 hover:bg-emerald-900 transition-all whitespace-nowrap shadow-xl shadow-emerald-900/10">
                 Book a Demo <ArrowUpRight size={20} />
               </a>
             </div>
