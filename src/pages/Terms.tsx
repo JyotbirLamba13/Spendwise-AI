@@ -13,7 +13,7 @@ export default function Terms() {
          <p>The free tier of the Analyzer tool is provided "as is" and is subject to rate limiting and fair use policies to ensure stability for all customers.</p>
          
          <h3>3. AI Accuracy</h3>
-         <p>While our models are highly tuned for financial analysis, all AI-generated insights, categorizations, and savings recommendations should be reviewed by a qualified financial professional before taking action. ClearSpend is a tooling layer, not a replacement for legal or financial advising.</p>
+         <p>ClearSpend uses a general-purpose AI model, which can make mistakes. All AI-generated insights, categorizations, and savings recommendations should be reviewed by a qualified financial professional before taking action. ClearSpend is a tooling layer, not a replacement for legal or financial advising.</p>
          
          <h3>4. Contact</h3>
          <p>For questions about these terms, please contact us at jyotbirl13@gmail.com.</p>

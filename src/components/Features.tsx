@@ -6,8 +6,8 @@ const features = [
   {
     icon: Target,
     title: "Automatic Categorization",
-    description: "SaaS, payroll, marketing, and operations—instantly sorted with 99% accuracy.",
-    details: "Our NLP engine processes transaction descriptions and maps them against a proprietary taxonomy. It automatically identifies merchant names, strips out location data, and categorizes the spend accurately without needing manual rules."
+    description: "SaaS, payroll, marketing, and operations, sorted into clear categories.",
+    details: "An AI model reads your transaction descriptions and groups them into spending categories, without needing manual rules. Category totals are then calculated from the listed transactions, not taken from the AI."
   },
   {
     icon: TrendingDown,

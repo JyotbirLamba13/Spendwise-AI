@@ -10,7 +10,7 @@ const faqs = [
   },
   {
     q: "How accurate is the AI analysis?",
-    a: "Our model is specifically trained on business financial transactions and achieves 99%+ accuracy in categorization and anomaly detection."
+    a: "ClearSpend uses a general-purpose AI model, so it can miss or miscategorize transactions. Category totals are calculated from the listed transactions, not taken from the AI. Check important figures against your original statement before acting on them."
   },
   {
     q: "What file formats are supported?",
