@@ -34,5 +34,5 @@ npm run start   # reads PORT, default 3000, serves dist/
 ## How it is built
 
 - **Frontend:** React, Vite, Tailwind CSS, Recharts, Motion. Statements are parsed client-side with `pdfjs-dist`.
-- **Server:** Express (`server.ts`) with Helmet and rate limiting. It sends the extracted text to Groq (`llama-3.3-70b-versatile`) and validates the JSON report before returning it.
+- **Server:** Express (`server.ts`) with Helmet and rate limiting. It sends the extracted text to Groq (`openai/gpt-oss-120b`) and validates the JSON report before returning it.
 - The API key stays on the server. Never prefix it with `VITE_`, or it ends up in the browser bundle.

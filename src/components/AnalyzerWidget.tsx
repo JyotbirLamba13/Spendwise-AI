@@ -86,7 +86,9 @@ export default function AnalyzerWidget({ onReportGenerated, onNonFinancialDocume
         body: JSON.stringify({ text, fileName: file.name }),
       });
 
-      const data = await response.json();
+      const data = await response.json().catch(() => {
+        throw new Error('The analysis service did not respond properly. Please try again.');
+      });
 
       if (!response.ok) {
         if (data.error === 'NON_FINANCIAL_DOCUMENT') {
