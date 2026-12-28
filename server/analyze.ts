@@ -1,5 +1,6 @@
 import type { AnalysisReport, Transaction } from '../src/types.js';
 import { SYSTEM_PROMPT } from './prompt.js';
+import { finalizeReport, type Refund } from './totals.js';
 
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const MODEL = process.env.GROQ_MODEL || 'openai/gpt-oss-120b';
@@ -49,6 +50,11 @@ function transaction(v: any): Transaction {
   return { date: str(date), description: str(description), amount: Math.abs(num(amount)) };
 }
 
+const refund = (v: any): Refund => ({
+  ...transaction(v),
+  category: str(Array.isArray(v) ? v[3] : v?.category),
+});
+
 const named = (v: unknown) => list(v).map((x) => ({ name: str(x.name), total: num(x.total) }));
 const spend = (v: unknown) => list(v).map((x) => ({
   name: str(x.name) || 'Other',
@@ -62,7 +68,7 @@ export function toReport(raw: any): AnalysisReport | null {
   if (!raw || typeof raw !== 'object') return null;
   if (raw.isFinancialDocument === false) return { isFinancialDocument: false } as AnalysisReport;
   if (!Array.isArray(raw.categories) || !Array.isArray(raw.insights)) return null;
-  return {
+  return finalizeReport({
     isFinancialDocument: true,
     currency: { symbol: str(raw.currency?.symbol) || '$', code: str(raw.currency?.code) || 'USD' },
     totalIncome: num(raw.totalIncome),
@@ -96,7 +102,7 @@ export function toReport(raw: any): AnalysisReport | null {
         reversalTransaction: transaction(x.reversalTransaction),
         note: str(x.note),
       })),
-  };
+  }, list(raw.refunds).map(refund));
 }
 
 export async function analyzeStatement(input: string): Promise<AnalysisReport> {

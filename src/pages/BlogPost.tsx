@@ -20,7 +20,7 @@ const BLOG_CONTENT: Record<string, { title: string; date: string; content: React
           Traditionally, conducting a SaaS audit meant downloading months of bank statements, importing them into Excel, and spending 10 hours manually running VLOOKUPs against a vendor database. 
         </p>
         <p>
-          Today, tools like <strong>ClearSpend</strong> automate this instantly. By securely analyzing your raw transaction data in the browser, AI can instantly flag recurring charges and categorize them by department.
+          Today, tools like <strong>ClearSpend</strong> automate this instantly. Upload a statement and AI can flag repeated charges and group them by category.
         </p>
         <h2>Step 2: Identify Feature Overlap</h2>
         <p>
@@ -50,7 +50,7 @@ const BLOG_CONTENT: Record<string, { title: string; date: string; content: React
           The solution is <strong>Privacy-First AI</strong>. Unlike traditional cloud software that stores your documents on a server perpetually, ephemeral processing handles data strictly in-memory. 
         </p>
         <p>
-          When you use a platform like ClearSpend, the PDF or CSV is parsed locally or processed via a secure, zero-retention API endpoint. Once the analysis is complete and the dashboard is rendered, the raw data ceases to exist on the server.
+          When you use a platform like ClearSpend, the PDF or CSV is opened in your browser, and only its text is sent to an outside AI provider for analysis. ClearSpend itself doesn't save the statement.
         </p>
         <h2>Zero-Knowledge Architecture</h2>
         <p>

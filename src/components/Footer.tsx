@@ -15,7 +15,7 @@ export default function Footer() {
                <span className="text-xl font-bold tracking-tight text-brand">ClearSpend</span>
             </div>
             <p className="text-slate-500 max-w-sm leading-relaxed mb-8">
-              Enabling businesses to regain control of their capital through privacy-first financial intelligence.
+              Upload a statement and see where your business is overspending.
             </p>
             <div className="flex gap-4">
               <a href="https://x.com/jyotbirlamba" target="_blank" rel="noopener noreferrer" className="p-2 bg-slate-50 rounded-lg hover:bg-slate-100 transition-colors text-slate-400">

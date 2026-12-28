@@ -241,11 +241,11 @@ export default function ReportDashboard({ report }: Props) {
             <div className="absolute top-0 right-0 w-64 h-64 bg-accent/20 rounded-full blur-[80px] pointer-events-none" />
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-8 relative z-10">
               <div>
-                <h3 className="text-2xl font-bold mb-2">Want deeper analysis?</h3>
-                <p className="text-slate-600">Connect your accounting software for full historical trends and automated payroll auditing.</p>
+                <h3 className="text-2xl font-bold mb-2">Questions about your report?</h3>
+                <p className="text-slate-600">Get in touch to talk through the results or suggest an improvement.</p>
               </div>
               <a href="mailto:jyotbirl13@gmail.com" className="bg-brand text-white px-8 py-4 rounded-full font-bold flex items-center gap-2 hover:bg-emerald-900 transition-all whitespace-nowrap shadow-xl shadow-emerald-900/10">
-                Book a Demo <ArrowUpRight size={20} />
+                Get in Touch <ArrowUpRight size={20} />
               </a>
             </div>
           </div>
@@ -455,7 +455,7 @@ const CategoryRow: React.FC<{ cat: SpendCategory; color: string; currency: Curre
                     <tr key={i} className="border-t border-slate-100 first:border-0">
                       <td className="px-3 py-2 text-slate-400 whitespace-nowrap">{tx.date}</td>
                       <td className="px-3 py-2 text-slate-600 font-medium truncate max-w-[120px]">{tx.description}</td>
-                      <td className="px-3 py-2 text-right font-mono font-bold text-slate-800">{fmt(tx.amount, currency)}</td>
+                      <td className={cn('px-3 py-2 text-right font-mono font-bold whitespace-nowrap', tx.amount < 0 ? 'text-emerald-600' : 'text-slate-800')}>{tx.amount < 0 ? '−' : ''}{fmt(tx.amount, currency)}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -496,9 +496,11 @@ const InsightCard: React.FC<{ insight: Insight; currency: Currency }> = ({ insig
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between mb-2 gap-2">
             <h4 className="text-base sm:text-lg font-bold text-slate-900">{insight.title}</h4>
             <div className="flex items-center gap-2 shrink-0">
-              <span className={cn('px-3 py-1 rounded-full text-xs font-bold', colors.badge)}>
-                Save {fmt(insight.impactAmount, currency)}
-              </span>
+              {insight.impactAmount > 0 && (
+                <span className={cn('px-3 py-1 rounded-full text-xs font-bold', colors.badge)}>
+                  Save up to {fmt(insight.impactAmount, currency)}
+                </span>
+              )}
               {isExpandable && (
                 <ChevronDown size={16} className={cn('text-slate-400 transition-transform duration-200', expanded && 'rotate-180')} />
               )}

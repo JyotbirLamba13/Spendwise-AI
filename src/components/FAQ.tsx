@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from 'motion/react';
 const faqs = [
   {
     q: "Do you store my financial data?",
-    a: "No. Your data is processed in-memory during analysis and immediately discarded. We do not store, retain, or sell your financial information."
+    a: "ClearSpend doesn't save your statement or sell your data. Your file is opened in your browser, and the text inside it is sent through our server to Groq, the AI provider that analyzes it. That text can include names and account details, so remove anything you don't want to share."
   },
   {
     q: "How accurate is the AI analysis?",
@@ -14,15 +14,15 @@ const faqs = [
   },
   {
     q: "What file formats are supported?",
-    a: "We currently support PDF and CSV formats from all major banks. If your PDF is password-protected, you can enter the password securely in the widget."
+    a: "We currently support text-based PDF and CSV statements, but not scanned images. Long statements may need to be split into shorter periods, such as one month. If your PDF is password-protected, you can enter the password securely in the widget."
   },
   {
     q: "Is this really free?",
-    a: "Yes. This tool is free to use for any business. We offer it to demonstrate the power of our deeper financial intelligence platform."
+    a: "Yes. There is no sign-up or paid plan. Usage limits apply, so you may be asked to wait a minute between statements."
   },
   {
-    q: "What happens after I book a demo?",
-    a: "We'll show you how to automate these insights by connecting directly to your bank and accounting software for real-time monitoring."
+    q: "How do I get in touch?",
+    a: "Use any contact link on the site to send an email. ClearSpend doesn't connect to your bank or accounting software."
   }
 ];
 

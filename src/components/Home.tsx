@@ -74,15 +74,15 @@ export default function Home() {
                 <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8 text-center text-emerald-200/80 text-sm font-medium">
                   <div className="flex items-center gap-2">
                      <ShieldCheck size={16} className="text-accent" />
-                     <span>Zero-Data Retention</span>
+                     <span>No Statements Saved by ClearSpend</span>
                   </div>
                   <div className="flex items-center gap-2">
                      <ShieldCheck size={16} className="text-accent" />
-                     <span>Ephemeral In-Memory Processing</span>
+                     <span>Files Read in Your Browser</span>
                   </div>
                   <div className="flex items-center gap-2">
                      <ShieldCheck size={16} className="text-accent" />
-                     <span>Strictly No LLM Training</span>
+                     <span>Only Extracted Text Is Sent</span>
                   </div>
                 </div>
               </div>

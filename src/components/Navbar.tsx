@@ -21,7 +21,7 @@ export default function Navbar() {
         </div>
 
         <a href="mailto:jyotbirl13@gmail.com" className="bg-accent text-brand text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-[#c3e83b] transition-all shadow-lg shadow-emerald-900/10">
-          Book a Demo
+          Get in Touch
         </a>
       </div>
     </nav>

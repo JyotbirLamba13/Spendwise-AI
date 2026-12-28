@@ -40,7 +40,7 @@ export default function Hero({ onStartAnalysis, onLoadSample }: HeroProps) {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-lg md:text-xl text-slate-500 mb-12 max-w-2xl mx-auto leading-relaxed"
           >
-            Privacy-first AI spend analysis in seconds. Get a CFO-level report by simply uploading your statement. No sign-up required.
+            See where the money goes in seconds. Upload a statement and get a clear AI spending report. No sign-up required.
           </motion.p>
 
           <motion.div

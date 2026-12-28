@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Target, TrendingDown, Repeat, Zap, ChevronDown } from 'lucide-react';
+import { Target, RotateCcw, Repeat, Zap, ChevronDown } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
 const features = [
@@ -10,22 +10,22 @@ const features = [
     details: "An AI model reads your transaction descriptions and groups them into spending categories, without needing manual rules. Category totals are then calculated from the listed transactions, not taken from the AI."
   },
   {
-    icon: TrendingDown,
-    title: "Trend Detection",
-    description: "Surface month-over-month costs that are quietly creeping up.",
-    details: "By analyzing your historical run-rate, ClearSpend detects subtle percentage increases in usage-based pricing models (like AWS or Stripe) and alerts you before they become massive budget overruns."
+    icon: RotateCcw,
+    title: "Refund Matching",
+    description: "Refunds come off your spending instead of counting as income.",
+    details: "When a refund matches a purchase in the same statement, ClearSpend shows the two together. Refunds for older purchases get their own line."
   },
   {
     icon: Repeat,
     title: "Duplicate Alerts",
-    description: "Identify redundant software tools and duplicate billings instantly.",
-    details: "We cross-reference categories across your organization to find overlapping tools (e.g., paying for both Asana and Jira) and detect duplicate subscriptions charged to different corporate cards."
+    description: "Flag repeated charges that may be billing mistakes.",
+    details: "ClearSpend looks for the same amount, 100 or more, charged more than once within 7 days. Check each one before you dispute it."
   },
   {
     icon: Zap,
     title: "AI Recommendations",
-    description: "Personalized advice to reduce your burn rate and improve margins.",
-    details: "ClearSpend doesn't just show you data; it provides actionable steps. Like recommending a switch to Annual billing for a 20% discount on a vendor you've used consistently for 8 months."
+    description: "Suggestions based on the transactions in your statement.",
+    details: "Each suggestion links to the transactions behind it. Savings are capped using those transactions, and essentials such as rent are never counted as savings."
   }
 ];
 
