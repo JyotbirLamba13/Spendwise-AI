@@ -4,6 +4,12 @@ Upload a bank or card statement and get a plain-English breakdown of where the m
 
 **Live demo:** https://spendwise-ai-rose.vercel.app
 
+[![ClearSpend home page: know exactly where your business is overspending](docs/screenshot.png)](https://spendwise-ai-rose.vercel.app)
+
+Don't want to upload your own statement? Hit **See Sample Report** and have a look around first.
+
+> The repo is still called Spendwise-AI, that was the earlier name. Same product :)
+
 ## What it does
 
 | Feature | What you get |
